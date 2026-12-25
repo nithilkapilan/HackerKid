@@ -1,0 +1,77 @@
+my_list1=["apple","banana","orange"]
+print(my_list1[-1])
+
+my_list1=["apple","banana","orange"]
+print(my_list1[4])
+
+l1=[3,"aaa",4,"bb","cc",7]
+l1.insert(1,"orange")
+print(l1)
+
+l1=[3,"aaa",4,"bb","cc",7]
+l1.append(2.555)
+print(l1)
+
+l1=[3,"aaa",4,"bb","cc",7]
+l2=["aa",1.45,2]
+l1.extend(l2)
+print(l1)
+
+l1=[3,"aaa",4,"bb","cc",7]
+l2=["aa",1.45,2]
+l3=["rr",5.90]
+l1.extend(l2)
+l1.extend(l3)
+print(l1)
+
+l7=[3,5,7]
+print(l7[-1])
+
+l7=[3,5,7]
+print(l7[0])
+
+la=[7,5,6,4,9,23]
+la.sort(reverse=True)
+print(la)
+
+la=[7,5,6,4,9,23]
+la.sort()
+print(la)
+
+l3=["orange","kiwi","apple","banana","watermelon","pineapple"]
+l3.sort(reverse=True)
+print(l3)
+
+l3=["orange","kiwi","apple","banana","watermelon","pineapple"]
+l3.sort()
+print(l3)
+
+my_list1=["apple","banana","orange"]
+print(my_list)
+
+#l3=["orange","kiwi","apple","banana","watermelon","pineapple"]
+#l3.remove("orange")
+#print(l3)
+
+l3=["orange","kiwi","apple","banana","watermelon","pineapple"]
+l3.pop(4)
+print(l3)
+
+ln5=["orange","kiwi","apple","banana","watermelon","pineapple"]
+ln5.clear()
+print(ln5)
+
+l3=[]
+for x in range(5):
+    ele=input("enter the element")
+    l3.append(ele)
+print(l3)
+
+#list - storing multiple values
+#[]
+#[1,2,3,4] separed by commas
+#values are indexed
+
+my_list1=["apple","banana","orange"]
+my_list2=[1,"aa",4,3.4,"rr",6,"er"]
+print(len(my_list2))
