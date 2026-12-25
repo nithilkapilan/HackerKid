@@ -1,0 +1,104 @@
+def greet(name):
+    print(f"hello , {name}..welcome")
+greet("Sanjay")
+greet("nithil")
+#
+def pn(a):
+
+    if a>0:
+        print("positive")
+    elif a<0:
+        print("negative")
+    else:
+        print("==")
+pn(0)
+
+list=[1,2,3,4]
+even_sum=0
+odd_sum=0
+for i in list:
+    if i%2==0:
+        even_sum += i
+    else:
+        odd_sum += i
+print(odd_sum)
+print(even_sum)
+def even(a):
+    if a%2==0:
+        print("even")
+    else:
+        print("odd")
+even(4567)
+
+def add(a,b):
+    c=a+b
+    return c
+
+def my_fn(*,x,r):
+    print(x+r)
+my_fn(x=5,r=9)
+
+def my_fn(x,l,/):
+    print(x+l)
+my_fn(7,8)
+
+def add(a,b):
+    c=a+b
+    return c
+print(add(5,3))
+
+def add(a,b):
+    print (a+b)
+add(5,3)
+
+def multiply (a):
+    ans=a*a
+    print("square=",ans)
+multiply(7)
+
+def my_fn():
+    print("happy learning")
+my_fn()
+
+def my_fn(*videogames):
+    print("my favourite game is",videogames[1])
+my_fn("Minecraft","asphalt","oceanhorn")
+
+def colour (colour):
+    print("My favourite is",colour)
+
+colour("red")
+colour("blue")
+colour("orange")
+
+def my_fn(name,grade):
+    print("im",name,". im studying grade",grade)
+my_fn("nithil",5)
+my_fn("lokith",7)
+my_fn("raghav",6)
+
+def my_fn(name,grade):
+    print("im",name,". im studying grade",grade)
+my_fn(grade=8,name="nithil")
+my_fn(grade=7,name="lokith")
+my_fn(grade=6,name="raghav")
+def my_fn(name,grade):
+    print("im",name,". im studying grade",grade)
+my_fn("nithil",5)
+
+def my_fn(name,grade):
+    print("im",name,". im studying grade",grade)
+my_fn(5,"nithil")
+def multiply():
+    a=int(input("Enter the first number:"))
+    b=int(input("Enter the second number:"))
+    c=a*b
+    print("answer=",c)
+multiply()
+
+def my_fn(list):
+    sum=0
+    for ele in list:
+         sum+=ele
+    print(sum)
+my_fn([1,3,5,7,9])
